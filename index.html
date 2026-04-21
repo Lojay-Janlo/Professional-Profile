@@ -1,14 +1,314 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Profile</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jaylo P. Guangco — Portfolio</title>
+<link href="style.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script>
+  (function(){
+    emailjs.init({ publicKey: "YOUR_EMAILJS_PUBLIC_KEY" });
+  })();
+</script>
+
 </head>
 <body>
-    <header>
-        <h1>Profile</h1>
-    </header>
+
+<div class="blob blob1"></div>
+<div class="blob blob2"></div>
+
+<!-- NAV -->
+<nav>
+  <a href="#home" class="nav-logo">JPG</a>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">
+    <span class="toggle-icon" id="theme-icon">🌙</span>
+    <span id="theme-label">Dark</span>
+  </button>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-tag">Aspiring Game Developer</div>
+      <h1>Hi, I'm <span>Jaylo</span><br>P. Guangco</h1>
+      <p class="hero-bio">A passionate Information Computer Technology student with a love for building interactive experiences — from web systems to game development. Currently leveling up my skills and crafting projects that blend creativity with code.</p>
+      <div class="hero-btns">
+        <a href="https://github.com/Lojay-Janlo/Resume.pdf" target="_blank" class="btn btn-primary" download>
+          ⬇ Download Resume
+        </a>
+        <a href="#projects" class="btn btn-outline">View My Work</a>
+      </div>
+    </div>
+    <div class="avatar-wrap">
+      <div class="avatar-ring"></div>
+      <div class="avatar" id="hero-avatar">JG</div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="fade-up">
+    <p class="section-label">Get to Know Me</p>
+    <h2>About Me</h2>
+    <div class="section-divider"></div>
+  </div>
+  <div class="about-grid fade-up">
+    <div class="about-text">
+      <p>I'm <strong style="color:var(--text)">Jaylo P. Guangco</strong>, a dedicated IT student and aspiring game developer based in the Philippines. I'm passionate about creating immersive digital experiences — whether it's a full-stack web application or an interactive game world.</p>
+      <p>My journey in tech started with curiosity and grew into a genuine drive to build things that matter. I enjoy exploring the intersection of visual design and programming logic, especially when it comes to game mechanics and systems design.</p>
+      <p>When I'm not coding, I'm probably playing games, sketching out game concepts, or learning new frameworks to expand my arsenal. My goal is to one day ship a game that players genuinely love.</p>
+    </div>
+    <div>
+      <p class="section-label" style="margin-bottom:1rem">Education</p>
+      <ul class="edu-list">
+        <li class="edu-item">
+          <span class="edu-icon">🏫</span>
+          <div>
+            <div class="edu-name">Gapan North Central School</div>
+            <div class="edu-level">Primary Education</div>
+          </div>
+        </li>
+        <li class="edu-item">
+          <span class="edu-icon">🏫</span>
+          <div>
+            <div class="edu-name">Divina Pastora College</div>
+            <div class="edu-level">Secondary Education</div>
+          </div>
+        </li>
+        <li class="edu-item">
+          <span class="edu-icon">💻</span>
+          <div>
+            <div class="edu-name">Kinect Academy Inc.</div>
+            <div class="edu-level">Technical-Vocational</div>
+          </div>
+        </li>
+        <li class="edu-item">
+          <span class="edu-icon">🎓</span>
+          <div>
+            <div class="edu-name">PHINMA Araullo University</div>
+            <div class="edu-level">Bachelor of Science in Information Technology (Current)</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="fade-up">
+    <p class="section-label">What I Work With</p>
+    <h2>Tech Stack</h2>
+    <div class="section-divider"></div>
+  </div>
+  <div class="skills-grid fade-up">
+    <div class="skill-card">
+      <div class="skill-icon">🌐</div>
+      <div class="skill-name">HTML</div>
+      <div class="skill-level">Proficient</div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon">🎨</div>
+      <div class="skill-name">CSS</div>
+      <div class="skill-level">Proficient</div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon">⚡</div>
+      <div class="skill-name">JavaScript</div>
+      <div class="skill-level">Proficient</div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon">🐘</div>
+      <div class="skill-name">PHP</div>
+      <div class="skill-level">Proficient</div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon">☕</div>
+      <div class="skill-name">Java</div>
+      <div class="skill-level">Proficient</div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="fade-up">
+    <p class="section-label">Things I've Built</p>
+    <h2>Projects</h2>
+    <div class="section-divider"></div>
+  </div>
+  <div class="projects-grid fade-up">
+
+    <!-- Project 1 -->
+    <div class="project-card">
+      <div class="project-img-area" onclick="document.getElementById('upload1').click()" title="Click to upload screenshot">
+        <div class="img-placeholder" id="placeholder1">
+          <span>🚁</span>
+          <span>Click to add screenshot</span>
+        </div>
+        <img id="img1" style="display:none" alt="Helicopter Store Website" />
+        <div class="upload-overlay">
+          <span>📸</span>
+          <span>Upload Screenshot</span>
+        </div>
+        <input type="file" id="upload1" class="file-input" accept="image/*" onchange="loadImage(event,'img1','placeholder1')">
+      </div>
+      <div class="project-body">
+        <div class="project-tag">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">Web Design</span>
+        </div>
+        <div class="project-title">HeliBay — Helicopter Store</div>
+        <p class="project-desc">A custom-built e-commerce website themed around selling helicopters — a fun and creative front-end project showcasing product layout design, responsive styling, and visual storytelling using pure HTML and CSS.</p>
+      </div>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="project-card">
+      <div class="project-img-area" onclick="document.getElementById('upload2').click()" title="Click to upload screenshot">
+        <div class="img-placeholder" id="placeholder2">
+          <span>📚</span>
+          <span>Click to add screenshot</span>
+        </div>
+        <img id="img2" style="display:none" alt="Java Book Borrowing System" />
+        <div class="upload-overlay">
+          <span>📸</span>
+          <span>Upload Screenshot</span>
+        </div>
+        <input type="file" id="upload2" class="file-input" accept="image/*" onchange="loadImage(event,'img2','placeholder2')">
+      </div>
+      <div class="project-body">
+        <div class="project-tag">
+          <span class="tag">Java</span>
+          <span class="tag red">MySQL</span>
+          <span class="tag">phpMyAdmin</span>
+        </div>
+        <div class="project-title">LibraTrack — Book Borrowing System</div>
+        <p class="project-desc">A Java-based library management system connected to a MySQL database via phpMyAdmin. Allows users to borrow, return, and track books with a structured backend — demonstrating database integration and OOP principles.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="fade-up">
+    <p class="section-label">Let's Connect</p>
+    <h2>Contact Me</h2>
+    <div class="section-divider"></div>
+  </div>
+  <div class="contact-wrap fade-up">
+    <div class="contact-info">
+      <p>I'm open to collaborations, internship opportunities, or just a good conversation about game dev, tech, or cool projects. Feel free to reach out!</p>
+      <div class="social-links">
+        <a href="mailto:GuangcoJaylo090@gmail.com" class="social-link">
+          <span class="social-icon">✉️</span>
+          GuangcoJaylo090@gmail.com
+        </a>
+        <a href="https://github.com/Lojay-Janlo" target="_blank" class="social-link">
+          <span class="social-icon">🐙</span>
+          github.com/Lojay-Janlo
+        </a>
+        <a href="https://www.facebook.com" target="_blank" class="social-link">
+          <span class="social-icon">📘</span>
+          Facebook Profile
+        </a>
+      </div>
+    </div>
+    <form class="contact-form" id="contact-form" onsubmit="handleSubmit(event)">
+      <div class="form-group">
+        <label for="from_name">Your Name</label>
+        <input type="text" id="from_name" name="from_name" placeholder="Enter your name" required />
+      </div>
+      <div class="form-group">
+        <label for="reply_to">Email Address</label>
+        <input type="email" id="reply_to" name="reply_to" placeholder="Enter your email" required />
+      </div>
+      <div class="form-group">
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject" placeholder="What's it about?" required />
+      </div>
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary form-submit" id="submit-btn">Send Message ✉️</button>
+      <p id="form-success" style="display:none;color:var(--accent);font-size:0.875rem;margin-top:0.5rem">✅ Message sent! I'll get back to you soon.</p>
+      <p id="form-error" style="display:none;color:var(--accent2);font-size:0.875rem;margin-top:0.5rem">❌ Something went wrong. Please try emailing directly.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p>Designed & built by <span>Jaylo P. Guangco</span> &mdash; Aspiring Game Developer 🎮</p>
+</footer>
+
+<script>
+function toggleTheme() {
+  const html = document.documentElement;
+  const isDark = html.getAttribute('data-theme') === 'dark';
+  html.setAttribute('data-theme', isDark ? 'light' : 'dark');
+  document.getElementById('theme-icon').textContent = isDark ? '☀️' : '🌙';
+  document.getElementById('theme-label').textContent = isDark ? 'Light' : 'Dark';
+}
+
+function loadImage(event, imgId, placeholderId) {
+  const file = event.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = function(e) {
+    const img = document.getElementById(imgId);
+    const placeholder = document.getElementById(placeholderId);
+    img.src = e.target.result;
+    img.style.display = 'block';
+    placeholder.style.display = 'none';
+  };
+  reader.readAsDataURL(file);
+}
+
+async function handleSubmit(e) {
+  e.preventDefault();
+  const btn = document.getElementById('submit-btn');
+  const successMsg = document.getElementById('form-success');
+  const errorMsg = document.getElementById('form-error');
+  successMsg.style.display = 'none';
+  errorMsg.style.display = 'none';
+  btn.textContent = 'Sending...';
+  btn.disabled = true;
+
+  try {
+    await emailjs.sendForm(
+      'YOUR_SERVICE_ID',
+      'YOUR_TEMPLATE_ID',
+      document.getElementById('contact-form')
+    );
+    successMsg.style.display = 'block';
+    e.target.reset();
+  } catch(err) {
+    errorMsg.style.display = 'block';
+    console.error('EmailJS error:', err);
+  } finally {
+    btn.textContent = 'Send Message ✉️';
+    btn.disabled = false;
+  }
+}
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(el => { if (el.isIntersecting) el.target.classList.add('visible'); });
+}, { threshold: 0.15 });
+document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+</script>
 </body>
 </html>
